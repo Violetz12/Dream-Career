@@ -1,0 +1,102 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: url('Background.png') no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 90px;
+    background: #b4cdff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 30px;
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.navbar {
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    font-size: 18px;
+    color: #fff;
+    font-weight: 500;
+    text-decoration: none;
+    position: relative;
+}
+
+.navbar a::before {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #fff;
+    transition: width .3s;
+}
+
+.navbar a:hover::before {
+    width: 100%;
+}
+
+main {
+    margin-top: 80px; /* Adjust for fixed header height */
+}
+
+.img_teacher {
+    float: right;
+    width: 40%;
+    margin: 20px 20px 10px 15px;
+    border-radius: 30px;
+}
+
+.content2 {
+    margin: 10px;
+    color: rgba(0, 0, 0, 0.973);
+    text-align: left;
+}
+
+h2, h3, h4, p {
+    margin: 10px 0;
+}
+
+h4 {
+    font-size: 1.2em;
+}
+
+p {
+    margin: 10px 0;
+}
+
+.link1 {
+    color: #a9d6ff;
+    text-decoration: none;
+}
+
+.link1:hover {
+    color: white;
+    text-decoration: underline;
+}
